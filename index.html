@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amitabh Ranjan Assignment</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f4f4f4;
+        }
+        header, footer {
+            background: #222;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        nav {
+            background: #444;
+            color: white;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: #fff;
+            margin: 0 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .container {
+            width: 90%;
+            margin: auto;
+            padding: 20px;
+        }
+        img {
+            width: 100%;
+            max-width: 900px;
+            display: block;
+            margin: 20px auto;
+            border-radius: 8px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        table, th, td {
+            border: 1px solid #555;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+        form {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+        input, select, textarea, button {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 6px;
+            border: 1px solid #777;
+        }
+        figure {
+            text-align: center;
+            margin: 30px 0;
+        }
+        figcaption {
+            margin-top: 10px;
+            font-style: italic;
+        }
+        video, audio {
+            display: block;
+            margin: 20px auto;
+            width: 80%;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Amitabh Ranjan Assignment</h1>
+</header>
+
+<nav>
+    <a href="#image">Image</a>
+    <a href="#form">Form</a>
+    <a href="#table">Table</a>
+    <a href="#list">Lists</a>
+    <a href="#media">Media</a>
+</nav>
+
+<main class="container">
+
+    <!-- Section: Image -->
+    <section id="image">
+        <h2 style="text-align:center;">Campus Image</h2>
+
+        <figure>
+            <img src="https://share.google/e2IltP17W8QB5P45u" alt="Campus Image">
+            <figcaption>Embedded Image using &lt;img&gt; and &lt;figure&gt;</figcaption>
+        </figure>
+
+        <p style="text-align:center;">
+            Visit my website:
+            <a href="https://amitabhranjan.netlify.app/" target="_blank">
+                https://amitabhranjan.netlify.app/
+            </a>
+        </p>
+    </section>
+
+    <!-- Section: Form -->
+    <section id="form">
+        <h2>Form Example (&lt;form&gt;, &lt;input&gt;, &lt;select&gt;, &lt;textarea&gt;)</h2>
+
+        <form>
+            <label>Name:</label>
+            <input type="text" placeholder="Enter your name">
+
+            <label>Department:</label>
+            <select>
+                <option>CSE</option>
+                <option>IT</option>
+                <option>ECE</option>
+                <option>ME</option>
+            </select>
+
+            <label>Your Message:</label>
+            <textarea rows="4" placeholder="Write something..."></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <!-- Section: Table -->
+    <section id="table">
+        <h2>Table Example (&lt;table&gt;)</h2>
+
+        <table>
+            <tr>
+                <th>Roll No</th>
+                <th>Name</th>
+                <th>Department</th>
+            </tr>
+            <tr>
+                <td>101</td>
+                <td>Amitabh</td>
+                <td>CSE</td>
+            </tr>
+            <tr>
+                <td>102</td>
+                <td>Khushi</td>
+                <td>IT</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Section: Lists -->
+    <section id="list">
+        <h2>Lists Example (&lt;ul&gt;, &lt;ol&gt;)</h2>
+
+        <h3>Unordered List</h3>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ul>
+
+        <h3>Ordered List</h3>
+        <ol>
+            <li>Frontend</li>
+            <li>Backend</li>
+            <li>Database</li>
+        </ol>
+    </section>
+
+    <!-- Section: Media -->
+    <section id="media">
+        <h2>Media Example (&lt;video&gt;, &lt;audio&gt;)</h2>
+
+        <video controls>
+            <source src="" type="video/mp4">
+            Your browser does not support video.
+        </video>
+
+        <audio controls>
+            <source src="" type="audio/mpeg">
+            Your browser does not support audio.
+        </audio>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2025 Amitabh Ranjan — HTML Assignment</p>
+</footer>
+
+</body>
+</html>
